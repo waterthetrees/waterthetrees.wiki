@@ -34,7 +34,7 @@ React, Mapbox, Node, Postgres
 1. Pull from development so you have the latest code
 2. Create a new GitHub branch.
 3. Build your feature.
-4. Test your feature with unit tests, integration tests, and acceptance tests. Feel free to bring in new testing tools to the group.
+4. [Test your feature with unit tests, integration tests, and acceptance tests. Feel free to bring in new testing tools to the group.](https://github.com/waterthetrees/waterthetrees/wiki/Testing)
 5. Make a pull request to the development branch. Request reviews from members of the team.
 6. When in doubt, ask more people for reviews!
 7. Include screenshots whenever you’re building a frontend feature
