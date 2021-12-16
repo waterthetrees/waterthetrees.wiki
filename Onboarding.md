@@ -7,8 +7,11 @@ Water The Trees is an open source platform that helps local communities crowd so
 
 
 ## Things to play with
+
 [WaterTheTrees.com](https://WaterTheTrees.com) — try watering, mulching, planting, or recording the health of a tree in your neighborhood and add it on the map.
+
 [opentrees.org](https://opentrees.org) — a similar project in Australia that we want to emulate
+
 [mapbox.com](https://mapbox.com) - mapbox examples
 
 ## Things to join
