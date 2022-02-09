@@ -5,7 +5,8 @@
 2. Always follow the camping rule. Leave the codebase healthier than when you found it. The change can be small.
 3. Refactoring should make the code easier to read.
 4. Refactoring should be part of a typical developer routine.
-4. If we need to refactor a large part of the system or a library, we make it a team effort. Whenever anyone goes near any code in the refactoring zone, we move it a little way in the direction we want to improve.
+5. If we need to refactor a large part of the system or a library, we make it a team effort. Whenever anyone goes near any code in the refactoring zone, we move it a little way in the direction we want to improve.
+6 If there's not a clear need to rename files, functions, variables, leave naming conventions as-is.
 
 While it's great to use this project to practice architecture testing on your own, please look at the project list for contribution ideas that we need!
 
