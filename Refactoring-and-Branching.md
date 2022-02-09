@@ -5,7 +5,7 @@
 2. Always follow the camping rule. Leave the codebase healthier than when you found it. The change can be small.
 3. Refactoring should make the code easier to read.
 4. Refactoring should be part of a typical developer routine.
-5. If we need to refactor a large part of the system or a library, we make it a team effort. Whenever anyone goes near any code in the refactoring zone, we move it a little way in the direction we want to improve. Before you decide to refactor or rewrite everything, please read this: [Refactor-vs-Rewrite](https://www.techtarget.com/searchapparchitecture/tip/Refactor-vs-rewrite-Deciding-what-to-do-with-problem-software)
+5. If we need to refactor a large part of the system or a library, we make it a team effort. Whenever anyone goes near any code in the refactoring zone, we move it a little way in the direction we want to improve. Before you decide you want to refactor or rewrite everything while contributing a feature, please read this: [Refactor-vs-Rewrite](https://www.techtarget.com/searchapparchitecture/tip/Refactor-vs-rewrite-Deciding-what-to-do-with-problem-software)
 6. If there's not a clear need to rename files, functions, variables, leave naming conventions as-is.
 
 Please look at the project list for code contributions we need!
