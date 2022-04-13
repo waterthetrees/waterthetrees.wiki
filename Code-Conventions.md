@@ -17,8 +17,8 @@
 
 # Refactoring
 
-0. Complexity is a factor going against security and readability and maintainability, follow KISS when refactoring. If something is simple and works, don't add complexity if it doesn't add a huge amount of value. Value readability and maintainability over premature optimization. This is open source project with junior developers passing through. If they can't understand it easily, rewrite it so they will.
-1. Refactorings should be small and should not break existing code.
+0. Complexity is a factor going against security and readability and maintainability, follow KISS when refactoring. If something is simple and works, don't add complexity if it doesn't add a huge amount of value. Value readability and maintainability over premature optimization. Keep in mind this is an open source project with short term junior developers passing through or adding small contributions. If they can't understand it easily and quickly, rewrite it so they will.
+1. Refactoring should be small and should not break existing code.
 2. Always follow the camping rule. Leave the codebase healthier than when you found it. The change can be small.
 3. Refactoring should make the code easier to read.
 4. Refactoring should be part of a typical developer routine.
