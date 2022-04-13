@@ -17,12 +17,15 @@
 
 # Refactoring
 
+0. Complexity is a factor going against security and readability and maintainability, follow KISS.
 1. Refactorings should be small and should not break existing code.
 2. Always follow the camping rule. Leave the codebase healthier than when you found it. The change can be small.
 3. Refactoring should make the code easier to read.
 4. Refactoring should be part of a typical developer routine.
 5. If we need to refactor a large part of the system or a library, we make it a team effort. Whenever anyone goes near any code in the refactoring zone, we move it a little way in the direction we want to improve. Before you decide you want to refactor or rewrite everything while contributing a feature, please read this: [Refactor-vs-Rewrite](https://www.techtarget.com/searchapparchitecture/tip/Refactor-vs-rewrite-Deciding-what-to-do-with-problem-software)
 6. If there's not a clear need to rename files, functions, variables, leave naming conventions as-is.
+
+[Coding_conventions](https://en.wikipedia.org/wiki/Coding_conventions)
 
 Please look at the project list for code contributions we need or add a new idea and bring it up at the meeting! [Water the Trees Project](https://github.com/orgs/waterthetrees/projects/2)
 
