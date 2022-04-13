@@ -23,7 +23,7 @@
 3. Refactoring should make the code easier to read.
 4. Refactoring should be part of a typical developer routine.
 5. If we need to refactor a large part of the system or a library, we make it a team effort. Whenever anyone goes near any code in the refactoring zone, we move it a little way in the direction we want to improve. Before you decide you want to refactor or rewrite everything while contributing a feature, please read this: [Refactor-vs-Rewrite](https://www.techtarget.com/searchapparchitecture/tip/Refactor-vs-rewrite-Deciding-what-to-do-with-problem-software)
-6. If there's not a clear need to rename files, functions, variables, leave naming conventions as-is.
+6. If there's not a clear need to rename files, functions, variables, leave naming conventions as-is. Name changes that help developers understand the code faster are preferable over generalization and obsuration.
 
 [Coding_conventions](https://en.wikipedia.org/wiki/Coding_conventions)
 
