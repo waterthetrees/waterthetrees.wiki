@@ -15,6 +15,8 @@
 3. Be respectful of code reviewers time and sanity. It's an open source project, short on-topic succinct PRs are easier to review than long PRs with everything and the kitchen sink changed. Your code will go through review faster with smaller PRs.
 4. Link to an issue if possible. If there isn't one yet, create one in the [Water the Trees Project board](https://github.com/orgs/waterthetrees/projects/2)
 
+[written-unwritten-guide-pull-requests](https://www.atlassian.com/blog/git/written-unwritten-guide-pull-requests)
+
 # Refactoring
 
 0. Complexity is a factor going against security and readability and maintainability, follow KISS when refactoring. If something is simple and works, don't add complexity if it doesn't add a huge amount of value. Value readability and maintainability over premature optimization. Keep in mind this is an open source project with short term junior developers passing through or adding small contributions. If they can't understand it easily and quickly, rewrite it so they will.
