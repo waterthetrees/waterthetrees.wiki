@@ -31,8 +31,12 @@
 
 1. Use eslint and prettier. Please conform to our current styles in the linter, it makes it easier to read and less likely to have developer arguments.
 
+# Naming
 
-[Coding_conventions](https://en.wikipedia.org/wiki/Coding_conventions)
+1. Try to be descriptive with names but don't go overboard with a 60 character variable!
+[long-names-are-long](http://journal.stuffwithstuff.com/2016/06/16/long-names-are-long/)
+2. Don't be overly vague or use super generic names like: data, state, amount, value, manager, engine, object, entity, and instance.
+3. Be consistent with the current code base and use the linter!
 
 Please look at the project list for code contributions we need or add a new idea and bring it up at the meeting! [Water the Trees Project](https://github.com/orgs/waterthetrees/projects/2)
 
