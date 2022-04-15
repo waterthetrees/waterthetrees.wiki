@@ -37,6 +37,7 @@
 [long-names-are-long](http://journal.stuffwithstuff.com/2016/06/16/long-names-are-long/)
 2. Don't be overly vague or use super generic names like: data, state, amount, value, manager, engine, object, entity, and instance.
 3. Be consistent with the current code base and use the linter!
+4. Don't use variable or Component names that are the same as standard HTML syntax or js built in methods.
 
 Please look at the project list for code contributions we need or add a new idea and bring it up at the meeting! [Water the Trees Project](https://github.com/orgs/waterthetrees/projects/2)
 
