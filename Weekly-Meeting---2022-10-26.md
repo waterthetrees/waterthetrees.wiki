@@ -10,14 +10,15 @@
 
 [How to set up Full Stack dev env](https://github.com/waterthetrees/waterthetrees)
 
-## [Needs help](https://github.com/orgs/waterthetrees/projects/2/views/7)
+## Needs help
 
-Feel Free to assign yourself to one of these! Ask if you need more context.
+Feel Free to assign yourself to [one of these issue](https://github.com/orgs/waterthetrees/projects/2/views/7)! Ask if you need more context.
 
-## [In Progress Updates](https://github.com/orgs/waterthetrees/projects/2/views/9)
+## In Progress Updates
 
-If you are not actively working on it, please put it into your backlog but keep yourself assigned to it. 
-If you are actively working on it, we'd love to hear about your updates.
+[If you are actively working on an issue, give us an update!](https://github.com/orgs/waterthetrees/projects/2/views/9)
+Feel free to add a status update to the issue itself so we can read the details.
+If you are not actively working on it, please put it into your backlog but keep yourself assigned to it. If you have any blockers, please add that to the issue.
 
 ## Troubleshooting
 
