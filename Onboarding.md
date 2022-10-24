@@ -24,19 +24,19 @@ Post your email/GitHub on the #waterthetrees channel and we’ll add you to our 
 
 React, Mapbox, Node, Postgres
 
-## Ready to contribute?
+## Meet the group
 * Introduce yourself on the #waterthetrees Slack channel.
 * Join the zoom meetings @7:00pm on Wednesdays.
-* Get waterthetrees cloned and running on your computer.
+
+## Ready to contribute?
 * A starter task: play around and see if you find any problems or changes you want to make. File a git issue with the problem or change.
 
-## Our development process
-1. Pull from development so you have the latest code
-2. Create a new GitHub branch.
-3. Build your feature.
-4. [Test your feature with unit tests, integration tests, and acceptance tests. Feel free to bring in new testing tools to the group.](https://github.com/waterthetrees/waterthetrees/wiki/Testing)
-5. Make a pull request to the development branch. Request reviews from members of the team.
+1. Get waterthetrees cloned and running on your computer.
+2. Pull from main so you have the latest code
+3. Create a new GitHub branch like so: username/feature-type(bug/feature/patch)/branch-name 
+4. Build your feature.
+5. [Test your feature. Feel free to bring in new testing tools to the group.](https://github.com/waterthetrees/waterthetrees/wiki/Testing)
+6. Make a pull request to the main branch. Request reviews from members of the team.
 6. When in doubt, ask more people for reviews!
 7. Include screenshots whenever you’re building a frontend feature
-8. check on the dev server and test to make sure everything works.
-9. Then we will deploy to the production server, test it there, and push it to the main branch. The main branch should always be what’s on the production server.
+8. Check on the dev server and test to make sure everything works.
