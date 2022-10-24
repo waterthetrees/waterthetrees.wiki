@@ -36,7 +36,7 @@ React, Mapbox, Node, Postgres
 3. Create a new GitHub branch like so: username/feature-type(bug/feature/patch)/branch-name 
 4. Build your feature.
 5. [Test your feature. Feel free to bring in new testing tools to the group.](https://github.com/waterthetrees/waterthetrees/wiki/Testing)
-6. Make a pull request to the main branch. Request reviews from members of the team.
-6. When in doubt, ask more people for reviews!
+6. Make a pull request to the repo's main branch. If your PR is not ready but you want a review/help, keep it in draft mode!
+7. Request reviews from members of the team. When in doubt, ask more people for reviews!
 7. Include screenshots whenever you’re building a frontend feature
-8. Check on the dev server and test to make sure everything works.
+8. Check the [dev.waterthetrees.com](https://dev.waterthetrees.com) server and test to make sure everything works.
