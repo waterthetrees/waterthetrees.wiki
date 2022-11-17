@@ -15,7 +15,7 @@
 
 
 ## New People
-Herman!! Welcome!
+Herman and Raí!! Welcome!
 
 ## Needs help
 
