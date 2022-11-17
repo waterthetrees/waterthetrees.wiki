@@ -11,7 +11,7 @@
 
 [Help Wanted](https://github.com/orgs/waterthetrees/projects/2/views/7)
 
-[Figma](https://www.figma.com/file/5C3v1LUNwMPQy9JOgnKEtr/Water-the-Trees?node-id=31%3A2)
+[Figma Designs](https://www.figma.com/file/5C3v1LUNwMPQy9JOgnKEtr/Water-the-Trees?node-id=31%3A2)
 
 
 ## New People
