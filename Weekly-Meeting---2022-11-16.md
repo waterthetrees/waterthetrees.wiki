@@ -10,6 +10,9 @@
 
 [How to set up Full Stack dev env](https://github.com/waterthetrees/waterthetrees)
 
+## New People
+Herman!! Welcome!
+
 ## Needs help
 
 Feel Free to assign yourself to [one of these issue](https://github.com/orgs/waterthetrees/projects/2/views/7)! Ask if you need more context.
