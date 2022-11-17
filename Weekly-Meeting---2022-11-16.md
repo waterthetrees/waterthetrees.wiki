@@ -10,6 +10,11 @@
 
 [How to set up Full Stack dev env](https://github.com/waterthetrees/waterthetrees)
 
+[Help Wanted](https://github.com/orgs/waterthetrees/projects/2/views/7)
+
+[Design](https://www.figma.com/file/5C3v1LUNwMPQy9JOgnKEtr/Water-the-Trees?node-id=121%3A624)
+
+
 ## New People
 Herman!! Welcome!
 
