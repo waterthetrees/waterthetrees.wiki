@@ -4,7 +4,6 @@
 
 ## Contributing
 
-[Figma](https://www.figma.com/file/5C3v1LUNwMPQy9JOgnKEtr/Water-the-Trees?node-id=31%3A2)
 
 [How to set up Front End dev env](https://github.com/waterthetrees/wtt_front)
 
@@ -12,7 +11,7 @@
 
 [Help Wanted](https://github.com/orgs/waterthetrees/projects/2/views/7)
 
-[Design](https://www.figma.com/file/5C3v1LUNwMPQy9JOgnKEtr/Water-the-Trees?node-id=121%3A624)
+[Figma](https://www.figma.com/file/5C3v1LUNwMPQy9JOgnKEtr/Water-the-Trees?node-id=31%3A2)
 
 
 ## New People
