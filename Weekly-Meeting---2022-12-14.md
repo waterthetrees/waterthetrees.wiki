@@ -20,9 +20,13 @@ Radhika, Philip, Mason Welcome
 
 ## Needs help
 Rose: Meet with Radhika to chat about data
+
 Jason: Pass styling on to someone
+
 Vern: overflow hidden needs to be fixed!!!
+
 Jason: Let's use this: https://www.conventionalcommits.org/en/v1.0.0/ !!!!
+
 Vern: style conventions yet?
 
 Feel Free to assign yourself to [one of these issue](https://github.com/orgs/waterthetrees/projects/2/views/7)! Ask if you need more context.
