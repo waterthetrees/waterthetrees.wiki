@@ -2,9 +2,9 @@
 
 1. Use feature branches for all new features and bug fixes.
 2. Name feature branches for what the feature does
-`feature/new-buttons`
+`gitusername/feature/new-buttons`
 3. Name bugfixes for the bug
-`bugfix/page-blowing-up`
+`gitusername/bugfix/page-blowing-up`
 4. Merge feature branches into the development branch using pull requests.
 5. Keep a high quality, up-to-date development branch.
 
