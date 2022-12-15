@@ -1,6 +1,7 @@
-# Weekly Meeting - 2022-11-16
+# Weekly Meeting - 2022-12-14
 
 ## Hello and Welcome!
+
 
 ## Contributing
 
@@ -15,22 +16,18 @@
 
 
 ## New People
-Herman and Raí!! Welcome!
+Radhika, Philip, Mason Welcome
 
 ## Needs help
+Rose: Meet with Radhika to chat about data
+Jason: Pass styling on to someone
+Vern: overflow hidden needs to be fixed!!!
+Jason: Let's use this: https://www.conventionalcommits.org/en/v1.0.0/ !!!!
+Vern: style conventions yet?
 
 Feel Free to assign yourself to [one of these issue](https://github.com/orgs/waterthetrees/projects/2/views/7)! Ask if you need more context.
 
 ## In Progress Updates
-
-Jason wants to use class based routes for testing
-
-Database: we want to start using transactions so if we have more than one table getting updating, it will do rollback. Not sure about how good pg-promise is for that. - need more research
-
-Styled Components: 
-tailwind vs common stylesheets
-
-Div root hidden check on devices - add branch to dev server and check on devices.
 
 [If you are actively working on an issue, give us an update!](https://github.com/orgs/waterthetrees/projects/2/views/9)
 Feel free to add a status update to the issue itself so we can read the details.
