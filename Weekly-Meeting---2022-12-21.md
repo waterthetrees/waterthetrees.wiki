@@ -16,22 +16,23 @@
 
 
 ## New People
-Radhika, Philip, Mason Welcome
+Jason, Tom, Miriam Welcome
 
 ## Needs help
-Rose: Meet with Radhika to chat about data
+Randy: Done with invite a friend
 
-Jason: Pass styling on to someone
-
-Vern: overflow hidden needs to be fixed!!!
-
-Jason: Let's use this: https://www.conventionalcommits.org/en/v1.0.0/ !!!!
-
-Vern: style conventions yet?
 
 Feel Free to assign yourself to [one of these issue](https://github.com/orgs/waterthetrees/projects/2/views/7)! Ask if you need more context.
 
 ## In Progress Updates
+
+Tijani: testing app, adding carbon counter component
+
+Rose/Vern: working on community page
+
+Jason: setting up dev env
+
+Tom: exporting db schema
 
 [If you are actively working on an issue, give us an update!](https://github.com/orgs/waterthetrees/projects/2/views/9)
 Feel free to add a status update to the issue itself so we can read the details.
