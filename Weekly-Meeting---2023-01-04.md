@@ -1,4 +1,4 @@
-# Weekly Meeting - 2022-12-14
+# Weekly Meeting - 2023 01 04
 
 ## Hello and Welcome!
 
@@ -16,7 +16,7 @@
 
 
 ## New People
-Jason, Tom, Miriam Welcome
+Kevin Welcome
 
 ## Needs help
 Randy: Done with invite a friend
@@ -26,13 +26,10 @@ Feel Free to assign yourself to [one of these issue](https://github.com/orgs/wat
 
 ## In Progress Updates
 
-Tijani: testing app, adding carbon counter component
+Tom - database schema - shell script for pulling the postgres tables - YAY!!!!
+JasonB - weather and watering notifications - using weatherapi - rethink how /when to send
+Mason - having dev issues with server commented out in dockerfile in main branch. Working on zoom stuff, geolocation 
 
-Rose/Vern: working on community page
-
-Jason: setting up dev env
-
-Tom: exporting db schema
 
 [If you are actively working on an issue, give us an update!](https://github.com/orgs/waterthetrees/projects/2/views/9)
 Feel free to add a status update to the issue itself so we can read the details.
