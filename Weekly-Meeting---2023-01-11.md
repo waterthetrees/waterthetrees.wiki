@@ -1,6 +1,8 @@
-# Weekly Meeting - 2023 01 04
+# Weekly Meeting - 2023 01  11
 
 ## Hello and Welcome!
+
+Anusuya Choudhury, Jason Chew Hi!
 
 
 ## Contributing
@@ -16,20 +18,19 @@
 
 
 ## New People
-Kevin Welcome
+
 
 ## Needs help
-Randy: Done with invite a friend
 
 
 Feel Free to assign yourself to [one of these issue](https://github.com/orgs/waterthetrees/projects/2/views/7)! Ask if you need more context.
 
 ## In Progress Updates
 
-Tom - database schema - shell script for pulling the postgres tables - YAY!!!!
-JasonB - weather and watering notifications - using weatherapi - rethink how /when to send
-Mason - having dev issues with server commented out in dockerfile in main branch. Working on zoom stuff, geolocation 
-
+Vern - auth needs user image
+Mason - geolocate refactor
+Kevin - FAQ - image folder organization?
+Tom - ogr2ogr directly to postgres, clustering, geojson VT
 
 [If you are actively working on an issue, give us an update!](https://github.com/orgs/waterthetrees/projects/2/views/9)
 Feel free to add a status update to the issue itself so we can read the details.
