@@ -2,8 +2,6 @@
 
 ## Hello and Welcome!
 
-Anusuya Choudhury, Jason Chew Hi!
-
 
 ## Contributing
 
@@ -27,10 +25,12 @@ Feel Free to assign yourself to [one of these issue](https://github.com/orgs/wat
 
 ## In Progress Updates
 
-Vern - auth needs user image
+Vern - header, footer, icons export, going back to sass
 Mason - geolocate refactor
-Kevin - FAQ - image folder organization?
-Tom - ogr2ogr directly to postgres, clustering, geojson VT
+Kevin - FAQ - still having issues with linter
+Tom - [clustering per city with redis cache](https://docs.google.com/document/d/1GGCvFu-2R5guflsWKCos3E316xh67_Ltvq9va-2j0J4/edit#)
+Rose - source saving, adding new source, deal with functions
+Tijani - 
 
 [If you are actively working on an issue, give us an update!](https://github.com/orgs/waterthetrees/projects/2/views/9)
 Feel free to add a status update to the issue itself so we can read the details.
