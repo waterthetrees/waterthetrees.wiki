@@ -31,7 +31,7 @@ React, Mapbox, Node, Postgres
 ## Ready to contribute?
 * A starter task: play around and see if you find any problems or changes you want to make. File a git issue with the problem or change.
 
-1. Get waterthetrees cloned and running on your computer.
+1. Get [waterthetrees](https://github.com/waterthetrees/waterthetrees) cloned and running on your computer. Please reach out for help on slack if you're stuck!
 2. Always remember to git fetch and git rebase main.
 3. Find an issue here: [Needs Help](https://github.com/orgs/waterthetrees/projects/2/views/7) or here [Water the Trees project](https://github.com/orgs/waterthetrees/projects/2/views/1)
 3. Create a new GitHub branch like so: username/feature-type(bug/feature/patch)/branch-name 
