@@ -25,7 +25,7 @@ Feel Free to assign yourself to [one of these issue](https://github.com/orgs/wat
 
 ## In Progress Updates
 
-Vern - header, footer, icons export, going back to sass
+Vern, Mason, Tijani - style guide
 Mason - geolocate refactor
 Kevin - FAQ - still having issues with linter
 Tom - [clustering per city with redis cache](https://docs.google.com/document/d/1GGCvFu-2R5guflsWKCos3E316xh67_Ltvq9va-2j0J4/edit#)
