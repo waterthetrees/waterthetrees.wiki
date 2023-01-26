@@ -32,11 +32,12 @@ React, Mapbox, Node, Postgres
 * A starter task: play around and see if you find any problems or changes you want to make. File a git issue with the problem or change.
 
 1. Get waterthetrees cloned and running on your computer.
-2. Pull from main so you have the latest code
+2. Always remember to git fetch and git rebase main.
+3. Find an issue here: [Needs Help](https://github.com/orgs/waterthetrees/projects/2/views/7) or here [Water the Trees project](https://github.com/orgs/waterthetrees/projects/2/views/1)
 3. Create a new GitHub branch like so: username/feature-type(bug/feature/patch)/branch-name 
-4. code! Find an issue here: [Needs Help](https://github.com/orgs/waterthetrees/projects/2/views/7) or here [Water the Trees project](https://github.com/orgs/waterthetrees/projects/2/views/1)
-5. [Test your feature. Feel free to bring in new testing tools to the group.](https://github.com/waterthetrees/waterthetrees/wiki/Testing)
-6. Make a pull request to the repo's main branch. If your PR is not ready but you want a review/help, keep it in draft mode!
+4. Code! 
+5. [Test your code. Feel free to bring in new testing tools to the group.](https://github.com/waterthetrees/waterthetrees/wiki/Testing)
+6. Make a pull request to the repo's main branch. If your PR is not ready or you want a review/help, keep it in draft mode!
 7. Request reviews from members of the team. When in doubt, ask more people for reviews!
 7. Include screenshots whenever you’re building a frontend feature
-8. Check the [dev.waterthetrees.com](https://dev.waterthetrees.com) server and test to make sure everything works.
+8. Once it's merged to main, check the [dev.waterthetrees.com](https://dev.waterthetrees.com) server and test to make sure everything works.
