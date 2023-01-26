@@ -34,7 +34,7 @@ React, Mapbox, Node, Postgres
 1. Get waterthetrees cloned and running on your computer.
 2. Pull from main so you have the latest code
 3. Create a new GitHub branch like so: username/feature-type(bug/feature/patch)/branch-name 
-4. Build your feature.
+4. code! Find an issue here: [Needs Help](https://github.com/orgs/waterthetrees/projects/2/views/7) or here [Water the Trees project](https://github.com/orgs/waterthetrees/projects/2/views/1)
 5. [Test your feature. Feel free to bring in new testing tools to the group.](https://github.com/waterthetrees/waterthetrees/wiki/Testing)
 6. Make a pull request to the repo's main branch. If your PR is not ready but you want a review/help, keep it in draft mode!
 7. Request reviews from members of the team. When in doubt, ask more people for reviews!
