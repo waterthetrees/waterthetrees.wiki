@@ -1,19 +1,22 @@
 # Branching
 
-1. Use feature branches for all new features and bug fixes.
-2. Name feature branches for what the feature does
-`gitusername/feature/new-buttons`
-3. Name bugfixes for the bug
-`gitusername/bug/page-blowing-up`
-4. Merge feature branches into the development branch using pull requests.
-5. Keep a high quality, up-to-date development branch.
+1. Use branches for all new features, bug fixes, and patches.
+2. Name branches after the new functionality
+`gitusername/(feature/patch/bugfix)/new-buttons`
+3. Commit early and often. We are using squash and merge so your commits will get squashed when merging to main
+4. Write tests
+5. Get Code Review.
+6. Resolve all conversations
+7. Once approved, squash and merge to main
 
 # Pull Requests
 
-1. Keep on topic of the branch name and issue when submitting PRs
-2. Keep separate functionality in separate PRs and branches
-3. Be respectful of code reviewers time and sanity. It's an open source project, short on-topic succinct PRs are easier to review than long PRs with everything and the kitchen sink changed. Your code will go through review faster with smaller PRs.
-4. Link to an issue if possible. If there isn't one yet, create one in the [Water the Trees Project board](https://github.com/orgs/waterthetrees/projects/2)
+1. Keep on topic of the branch name and issue when submitting PRs, 
+2. Have separate branches and PRs for separate functionality, lean towards small PRs
+3. Create detailed commit messages. 
+4. Short on-topic succinct PRs are faster to review, keep git history clean, and are easier to regress if we find bugs.
+5. Explain in detail everything you've tested, show screenshots if relevant.
+6. Link to an issue if possible with `Fixes #20`. If there isn't one yet, create one in the [Water the Trees Project board](https://github.com/orgs/waterthetrees/projects/2)
 
 [written-unwritten-guide-pull-requests](https://www.atlassian.com/blog/git/written-unwritten-guide-pull-requests)
 
