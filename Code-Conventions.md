@@ -16,7 +16,7 @@
 3. Create detailed commit messages. 
 4. Short on-topic succinct PRs are faster to review, keep git history clean, and are easier to regress if we find bugs.
 5. Explain in detail everything you've tested, show screenshots if relevant.
-6. Link to an issue if possible with `Fixes #20`. If there isn't one yet, create one in the [Water the Trees Project board](https://github.com/orgs/waterthetrees/projects/2)
+6. Link to an issue if possible ([more info](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue)). Ex: `Fixes #20`. If there isn't one yet, create one in the [Water the Trees Project board](https://github.com/orgs/waterthetrees/projects/2)
 
 [written-unwritten-guide-pull-requests](https://www.atlassian.com/blog/git/written-unwritten-guide-pull-requests)
 
