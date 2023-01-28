@@ -32,7 +32,7 @@
 
 # Style Guide
 
-1. Use eslint and prettier. Please conform to our current styles in the linter, it makes it easier to read and less likely to have developer arguments.
+1. Use eslint and prettier. Please conform to our current styles in the linter, it makes it easier to read and less likely to have developer arguments. Other than that, the [Airbnb style guide](https://github.com/airbnb/javascript/tree/master/react) is usually a good rule of thumb. 
 
 # Naming
 
