@@ -36,6 +36,16 @@
 2. Other than that, the [Airbnb style guide](https://github.com/airbnb/javascript/tree/master/react) is usually a good rule of thumb. 
 3. For styling components, we are currently using [Styled Components](https://www.styled-components.com/).
 
+# Code Paradigm
+1. Prefer [Functional paradigm vs Object Oriented Programming](https://javascript.plainenglish.io/javascript-functional-vs-oop-fb5fbf15a35d)
+2. What is [Functional Programming](https://www.codingdojo.com/blog/what-is-functional-programming)
+3. [Functional Programming 101](https://github.com/readme/guides/functional-programming-basics)
+4. [functional-programming-in-javascript](https://www.geeksforgeeks.org/functional-programming-in-javascript/)
+  a. Avoid 'this'
+  b. Readability
+  d. Maintainability - its easy to change a single function than to extend a giant class
+  e. Testing is easier
+
 # Naming
 
 1. Try to be descriptive with names but don't go overboard with a 60 character variable!
