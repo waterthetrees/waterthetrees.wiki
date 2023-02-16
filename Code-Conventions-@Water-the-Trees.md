@@ -34,7 +34,7 @@
 
 1. Use eslint and prettier. There are usually plugins/extensions for your IDE of choice. Please conform to our current styles in the linter, it makes it easier to read and less likely to have developer arguments. 
 2. Other than that, the [Airbnb style guide](https://github.com/airbnb/javascript/tree/master/react) is usually a good rule of thumb. 
-3. For styling components, we are currently using [Styled Components](https://www.styled-components.com/).
+3. For styling components, we are currently using [SASS with BEM syntax](https://css-tricks.com/using-sass-control-scope-bem-naming/) and [Material UI](https://mui.com/material-ui/getting-started/overview/).
 
 # Code Paradigm
 1. Prefer [Functional paradigm vs Object Oriented Programming](https://javascript.plainenglish.io/javascript-functional-vs-oop-fb5fbf15a35d)
