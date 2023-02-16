@@ -42,7 +42,7 @@
 3. [Functional Programming 101](https://github.com/readme/guides/functional-programming-basics)
 4. [Functional Programming in Javascript](https://www.geeksforgeeks.org/functional-programming-in-javascript/)
 5. Functional programming Avoids 'this'
-6. Functional programming has easier faster readability
+6. Functional programming has [easier faster readability](https://javascript.plainenglish.io/stop-writing-classes-in-javascript-you-dont-need-to-use-this-instead-f6d143ef7a28)
 7. Functional programming Maintainability - its easy to change a single function than to extend a giant class
 8. [Testing is easier](https://www.sitepoint.com/testing-functional-javascript/)
 
