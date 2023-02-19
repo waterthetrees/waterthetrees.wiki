@@ -33,8 +33,10 @@
 # Style Guide
 
 1. Use eslint and prettier. There are usually plugins/extensions for your IDE of choice. Please conform to our current styles in the linter, it makes it easier to read and less likely to have developer arguments. 
-2. Other than that, the [Airbnb style guide](https://github.com/airbnb/javascript/tree/master/react) is usually a good rule of thumb. 
+2. For JavaScript and React style guidelines that compliment eslint/prettier, the [Airbnb style guide](https://github.com/airbnb/javascript/tree/master/react) is usually a good rule of thumb. 
 3. For styling components, we are currently using [SASS with BEM syntax](https://css-tricks.com/using-sass-control-scope-bem-naming/) and [Material UI](https://mui.com/material-ui/getting-started/overview/).
+4. We are considering moving to Tailwind CSS in the near future! Tailwind is a utility-first CSS framework that provides all the styling you'll ever need from a constrained set of primitive utilities. Read https://tailwindcss.com/ to get a sense of what using Tailwind looks like and what's possible. 
+5. The only knowledge required to use Tailwind is CSS knowledge! Use the search bar in https://tailwindcomponents.com/cheatsheet/ to find the class name that corresponds to the CSS you are trying to add. If what you're trying to do doesn't fit squarely into what's available, consult https://tailwindcss.com/docs/adding-custom-styles. 
 
 # Code Paradigm
 1. Prefer [Functional paradigm vs Object Oriented Programming](https://javascript.plainenglish.io/javascript-functional-vs-oop-fb5fbf15a35d)
