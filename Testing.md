@@ -35,8 +35,8 @@ The front end uses [Jest](https://jestjs.io) as the testing framework of choice 
 Unit tests
 
 Integration tests
-* We try to mostly write integration tests, with unit tests when necessary. 
-* On the front-end, in addition to normal integration tests, we also have a type of integration test called snapshot tests. [Read more here](https://jestjs.io/docs/snapshot-testing). To update snapshot tests that fail due to an expected added feature or update, simply execute `npm test -- -u`. 
+* We try to mostly write integration tests, with unit tests when necessary 
+* On the front-end, in addition to normal integration tests, we also have a type of integration test called snapshot tests. [Read more here](https://jestjs.io/docs/snapshot-testing). To update snapshot tests that fail due to an expected added feature or update, simply execute `npm test -- -u`
 
 End to end tests
 
