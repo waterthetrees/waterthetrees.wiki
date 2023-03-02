@@ -31,7 +31,14 @@ The back end uses [Jest](https://jestjs.io) as the testing framework of choice a
 
 The front end uses [Jest](https://jestjs.io) as the testing framework of choice and [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/) for APIs for working with React components in tests.
 
-We try to mostly write integration tests, with unit tests when necessary.
+## Types of Tests
+Unit tests
+
+Integration tests
+* We try to mostly write integration tests, with unit tests when necessary. 
+* On the front-end, in addition to normal integration tests, we also have a type of integration test called snapshot tests. [Read more here](https://jestjs.io/docs/snapshot-testing). To update snapshot tests that fail due to an expected added feature or update, simply execute `npm test -- -u`. 
+
+End to end tests
 
 ## Running the Tests
 
