@@ -29,6 +29,8 @@
 
 The back end uses [Jest](https://jestjs.io) as the testing framework of choice and [nock](https://github.com/nock/nock) to mock requests.
 
+The front end uses [Jest](https://jestjs.io) as the testing framework of choice and [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/) for APIs for working with React components in tests.
+
 We try to mostly write integration tests, with unit tests when necessary.
 
 ## Running the Tests
