@@ -5,15 +5,15 @@ Brainstorm and Map
 
 1. All trees in database
 2. Data
-    1. More tree details aka more data columns or data sources
-    2. Fix bad data aka better data
+    a. More tree details aka more data columns or data sources
+    b. Fix bad data aka better data
 3. Map Search
-    3. By address
-    4. By Tree id
+    a. By address
+    b. By Tree id
 4. Carbon stats per tree
 5. Carbon stats per city
-    5. Needs city tree counts, dbh, height
-    6. Unique tree db
+    a. Needs city tree counts, dbh, height
+    b. Unique tree db
 6. Bug hunting - tackle all issues with bug label
     7. Feedback form for broken stuff
 7. Delete and edit tree name without issue from id. This Requires all trees to be in database.
