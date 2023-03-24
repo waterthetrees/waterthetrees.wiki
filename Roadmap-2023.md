@@ -1,7 +1,5 @@
-
-
-## Water the Trees 2023 \
-Brainstorm and Map
+# Water the Trees 2023
+## Brainstorm and Roadmap
 
 1. All trees in database
 2. Data
