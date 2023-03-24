@@ -3,8 +3,6 @@
 ## Water the Trees 2023 \
 Brainstorm and Map
 
-
-
 1. All trees in database
 2. Data
     1. More tree details aka **more **data columns or data sources
@@ -18,7 +16,7 @@ Brainstorm and Map
     6. Unique tree db
 6. Bug hunting - tackle all issues with bug label
     7. Feedback form for broken stuff
-7. Delete and edit tree name without issue from id (Requires all trees to be in database)
+7. Delete and edit tree name without issue from id. This Requires all trees to be in database.
 8. Source file page
     8. Adding new data sources via front end to database
     9. Editing source data
@@ -53,11 +51,11 @@ Brainstorm and Map
 17. Design revamps
 18. Revive notifications feature
 19. Improve ETL pipelines
-20. Bulk actions such as adding/deleting trees and forests, mass watering
+20. Bulk actions such as adding and deleting trees and forests, mass watering
 21. More stuff with the notes feature 
     25. Confusion between notes and comments
 22. Dev ops stuff like CI/CD
-23. Richer functionality around adopting a tree (
+23. Richer functionality around adopting a tree
     26. Badges
     27. invite people to see trees you adopt
     28. notifications
@@ -69,8 +67,8 @@ Brainstorm and Map
     33. Content moderation of user input free form fields
 25. Redesign the planting feature
 26. Auth
-27. Groups / Tree Teams
-    34. Public / Private Groups
+27. Groups and Tree Teams
+    34. Public and Private Groups
 28. Public Profiles
 29. SEO
     35. Search engine snippets
