@@ -5,8 +5,8 @@ Brainstorm and Map
 
 1. All trees in database
 2. Data
-    1. More tree details aka **more **data columns or data sources
-    2. Fix bad data aka **better **data
+    1. More tree details aka more data columns or data sources
+    2. Fix bad data aka better data
 3. Map Search
     3. By address
     4. By Tree id
