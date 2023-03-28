@@ -42,3 +42,23 @@ React, Mapbox, Node, Postgres
 9. Request reviews from members of the team. When in doubt, ask more people for reviews!
 10. Include screenshots whenever you’re building a frontend feature
 11. Once it's merged to main, check the [dev.waterthetrees.com](https://dev.waterthetrees.com) server and test to make sure everything works.
+
+## FAQ
+*Why can't the city maintain the trees in their area? Why do they need our help to crowdsource volunteers?*
+
+\$\$\$ is why, tree programs in many cities are just under funded.
+
+*Are the trees you see only public trees belonging to the city? If I own a tree in my backyard, it's not going to show up on the website right?*
+
+You can add a public or private tree. Most of the trees are public trees, but you can add your own trees as well.
+
+*Where does the tree data come from?*
+
+Tree data comes from many different city websites. I just built out an interface for it. Not on production server yet but you can play with it here:
+https://dev.waterthetrees.com/source
+
+We use this repo to download the sources from the websites and create vector tiles for the map:
+https://github.com/waterthetrees/tree-sources. It basically iterates through these countries and downloads their data.
+
+Data sources:
+https://github.com/waterthetrees/tree-sources/tree/main/sources
