@@ -3,7 +3,9 @@
 Water The Trees is an open source platform that helps local communities crowd source urban tree maintenance and planting. We believe in the power of trees to increase carbon sequestration, to restore our natural habitat for birds, insects, fauna, and the human race.
 
 ## Introductory readings
+
 [WaterTheTrees Vision, Mission, Strategies, and Goals](https://github.com/waterthetrees/waterthetrees/wiki/Mission-Vision-Strategies-Goals)
+
 [Code of Conduct](https://github.com/waterthetrees/waterthetrees/wiki/Code-of-Conduct)
 
 ## Things to play with
