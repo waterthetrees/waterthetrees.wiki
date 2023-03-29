@@ -6,6 +6,8 @@ Water The Trees is an open source platform that helps local communities crowd so
 
 [WaterTheTrees Vision, Mission, Strategies, and Goals](https://github.com/waterthetrees/waterthetrees/wiki/Mission-Vision-Strategies-Goals)
 
+[Water the Trees Roadmap 2023](https://github.com/waterthetrees/waterthetrees/wiki/Roadmap-2023)
+
 [Code of Conduct](https://github.com/waterthetrees/waterthetrees/wiki/Code-of-Conduct)
 
 ## Things to play with
