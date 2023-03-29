@@ -54,11 +54,14 @@ You can add a public or private tree. Most of the trees are public trees, but yo
 
 *Where does the tree data come from?*
 
-Tree data comes from many different city websites. I just built out an interface for it. Not on production server yet but you can play with it here:
-https://dev.waterthetrees.com/source
+Tree data comes from many different city websites. We just built out an interface for it. You can play with it here:
+https://waterthetrees.com/source
 
 We use this repo to download the sources from the websites and create vector tiles for the map:
 https://github.com/waterthetrees/tree-sources. It basically iterates through these countries and downloads their data.
 
-Data sources:
+Data sources were historically here:
 https://github.com/waterthetrees/tree-sources/tree/main/sources
+
+We are moving over this process to our database:
+https://github.com/waterthetrees/wtt_db/blob/main/tables/public.sources.sql
