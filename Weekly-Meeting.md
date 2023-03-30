@@ -1,4 +1,4 @@
-# Weekly Meeting - 2023-02-15
+# Weekly Meeting - 2023-03-29
 
 ## Hello and Welcome!
 Welcome Tara Larsen
@@ -26,15 +26,20 @@ Feel Free to assign yourself to [one of these issue](https://github.com/orgs/wat
 
 ## In Progress Updates
 
-Vern - Reverse geolocate
+Randy finished the tree planting design epic and the tree details, needs someone to start that work
 
-Mason - Pair programming with testing? style guide?
+Vern - Found a qs vuln in our front end and the version we have may not be patched, replace body-parser or patch the dependency?
 
-Tom - awesome vacation - will ask Greg about Azure
+Paul - upgraded to React 18, updated the createRoot so he can use a carousel that uses it for the image uploader, wants to use labeling/semver versioning?
 
-Rose - fix timer for geojson - Jason's missing trees
+Luke's planning to finish up working on backend for the image uploader next week during spring break
 
-Jason - Going to work with photo upload with Kevin, db testing setup
+Tom - Finishing up on migrating all the trees over to the db, got most of his PR's through this week, we discussed changing id to treehash to be more clear so will create an epic for that work, 
+
+Rose - Tree filtering progress for tree lists per FUF's ask
+
+Tijani is finishing up adding the open collective donation button to the map and possibly a donate page.
+
 
 [If you are actively working on an issue, give us an update!](https://github.com/orgs/waterthetrees/projects/2/views/9)
 Feel free to add a status update to the issue itself so we can read the details.
