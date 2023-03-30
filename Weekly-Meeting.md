@@ -35,7 +35,7 @@ Luke's planning to finish up working on backend for the image uploader next week
 
 Tom - Finishing up on migrating all the trees over to the db, got most of his PR's through this week, we discussed changing id to treehash to be more clear so will create an epic for that work, 
 
-Rose - Tree filtering progress for tree lists per FUF's ask
+Rose - Tree filtering progress for tree lists per FUF's ask - Paul said to filter by tree type, Tom said to normalize images and capitalization
 
 Tijani is finishing up adding the open collective donation button to the map and possibly a donate page.
 
