@@ -1,7 +1,6 @@
 # Weekly Meeting - 2023-03-29
 
 ## Hello and Welcome!
-Welcome Tara Larsen
 
 
 ## Contributing
