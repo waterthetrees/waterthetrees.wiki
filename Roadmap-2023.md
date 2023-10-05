@@ -35,8 +35,7 @@
      Keep in mind mapbox fees - for how often this runs
 12. Taxonomy db table of world unique treenames - stretch goal - really nice to have
 13. Badges let's get them all
-14. Invite Friends
-     Sharing integrations with social media
+14. Invite Friends - Sharing integrations with social media
         1. Map homepage
         2. Tree slideout
         3. User page
