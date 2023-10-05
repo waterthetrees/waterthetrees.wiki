@@ -8,19 +8,19 @@
 3. Map Search
      By address
      By Tree id
-[x] 4. Carbon stats per tree
+4. Carbon stats per tree
 5. Carbon stats per city
      Needs city tree counts, dbh, height
      Unique tree db
-[ ]6. Bug hunting - tackle all issues with bug label
+6. Bug hunting - tackle all issues with bug label
      Feedback form for broken stuff
 7. Delete and edit tree name without issue from id. This Requires all trees to be in database.
-[x] 8. Source file page
-    [x]  Adding new data sources via front end to database
-    [x]  Editing source data
-    [x]  Turning off download for broken data urls
+8. Source file page
+     Adding new data sources via front end to database
+     Editing source data
+     Turning off download for broken data urls
      Notification to city source contact that data url no longer works
-    [x]  Export source data
+     Export source data
 9. Weather integrations
      For user page
      For watering notifications in summer
